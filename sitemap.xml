@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://xzxmuserver.github.io/code10/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://xzxmuserver.github.io/code10/id/"/>
@@ -13,15 +13,15 @@
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/fee-calculator.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/code10-vs-join2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/id/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://xzxmuserver.github.io/code10/id/"/>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/vi/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://xzxmuserver.github.io/code10/id/"/>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/zh/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://xzxmuserver.github.io/code10/id/"/>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/ru/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xzxmuserver.github.io/code10/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://xzxmuserver.github.io/code10/id/"/>
@@ -61,10 +61,14 @@
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/fomo-fee-schedule.csv</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://xzxmuserver.github.io/code10/fomo-referral-code-registry.csv</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://xzxmuserver.github.io/code10/network/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>

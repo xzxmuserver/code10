@@ -25,7 +25,7 @@
   "name": "Fomo fee calculator with CODE10",
   "url": "https://xzxmuserver.github.io/code10/fee-calculator.html",
   "inLanguage": "en",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "description": "Work out your Fomo spot trading fee with and without referral code CODE10, for Solana and other chains, plus the perps round-trip fee."
 }
 </script>
@@ -35,6 +35,7 @@
   "@type": "Dataset",
   "name": "Fomo fee schedule and referral code registry",
   "url": "https://xzxmuserver.github.io/code10/fee-calculator.html",
+  "dateModified": "2026-12-03",
   "description": "Verbatim fee schedule and referral code registry data behind the CODE10 fee calculator.",
   "distribution": [
     {
@@ -157,11 +158,16 @@ label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 4px}
 
 <div class="callout">
 <h3 style="margin-top:0">Net fee if cashback is paid</h3>
-<p>Per $1,000 at the percentage rate: no code $5.00, CODE10 $4.50. DEAL promises 12.5% cashback, which would bring the net fee to $3.94 per $1,000 if paid. JOIN2026 promises 15% cashback, which would bring the net fee to $3.83 per $1,000 if paid. Both cashback promises are unproven: no payout proof is published. JOIN2026 pays $0 cashback under $190 and $0 on perps. See <a href="code10-vs-join2026/">CODE10 vs JOIN2026</a> for the payout proof question.</p>
+<p>Per $1,000 at the percentage rate: no code $5.00, CODE10 $4.50. DEAL promises 17.5% cashback, raised from 12.5% on 1 Dec 2026, which would bring the net fee to $3.71 per $1,000 if paid. JOIN2026 promises 15% cashback, which would bring the net fee to $3.83 per $1,000 if paid. Both cashback promises are unproven: as of 3 Dec 2026 no payout proof is published, and the JOIN2026 operator's own cashback page now schedules the first payouts from January 2027. JOIN2026 pays $0 cashback under $190 and $0 on perps. See <a href="code10-vs-join2026/">CODE10 vs JOIN2026</a> for the payout proof question.</p>
 </div>
 
-<p>Data behind this calculator: <a href="fomo-fee-schedule.csv">fomo-fee-schedule.csv</a> and <a href="fomo-referral-code-registry.csv">fomo-referral-code-registry.csv</a>. Sources: Fomo Help Center #15171268 (referral codes, updated 10 Nov 2026), #14436214 (trading fees, updated 9 Nov 2026), #15453645 (perps fees, updated 5 Nov 2026), Fomo Terms of Service, 26 Oct 2026, section 8.</p>
-<p>Checked 1 Dec 2026.</p>
+<h2>Data</h2>
+<ul>
+<li>Dataset: <a href="https://huggingface.co/datasets/fomofamily/fomo-trading-fee-with-code10">Fomo trading fee with CODE10 (Hugging Face)</a> - the fee table behind this calculator as a downloadable dataset.</li>
+<li>Raw data: <a href="fomo-fee-schedule.csv">fomo-fee-schedule.csv</a> and <a href="fomo-referral-code-registry.csv">fomo-referral-code-registry.csv</a> (116 codes, checked 3 Dec 2026).</li>
+</ul>
+<p>Sources: Fomo Help Center #15171268 (referral codes, updated 10 Nov 2026), #14436214 (trading fees, updated 9 Nov 2026), #15453645 (perps fees, updated 5 Nov 2026), Fomo Terms of Service, 26 Oct 2026, section 8.</p>
+<p>Checked 3 Dec 2026.</p>
 
 <footer class="site">
 <p class="disclosure"><strong>Disclosure.</strong> I earn 25% of the fees from people who sign up with CODE10. It comes out of the fee you already pay, so it costs you nothing extra. CODE10 offers no cashback of any kind.</p>
@@ -196,7 +202,7 @@ label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 4px}
   // Perps (taker, tier 0, before funding): 0.095% per leg, about 0.19%
   // round trip, or about $1.90 per $1,000 of notional. No referral
   // discount on perps is verified.
-  // Checked 1 December 2026.
+  // Checked 3 December 2026.
   function roundHalfUpCents(value) {
     return Math.floor(value * 100 + 0.5) / 100;
   }

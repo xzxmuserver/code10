@@ -9,7 +9,7 @@ Live hub: <https://xzxmuserver.github.io/code10/>
 - **10% off** spot trading fees with CODE10 (0.50% to 0.45% on the percentage rate).
 - **$190 to $211 zone unresolved**: at a $200 trade the fee with CODE10 is $0.90 or $0.95, and $1.00 without a code.
 - **Perps about $1.90** per $1,000 round trip before funding (0.095% taker per leg). No referral discount on perps is verified.
-- **JOIN2026 and DEAL cashback unproven**: per $1,000, DEAL $3.94 and JOIN2026 $3.83 only if their cashback is paid. No payout proof is published for either code. Status as of 30 Nov 2026.
+- **JOIN2026 and DEAL cashback unproven**: per $1,000, DEAL $3.71 and JOIN2026 $3.83 only if their cashback is paid. No payout proof is published for either code. The 1 Dec 2026 JOIN2026 round did not pay out; the operator now schedules the first payouts from January 2027. Status as of 3 Dec 2026.
 
 ## Pages
 
@@ -17,7 +17,8 @@ Live hub: <https://xzxmuserver.github.io/code10/>
 - [Fee calculator](https://xzxmuserver.github.io/code10/fee-calculator.html)
 - [CODE10 vs JOIN2026: where is the payout proof?](https://xzxmuserver.github.io/code10/code10-vs-join2026/)
 - [Indonesia](https://xzxmuserver.github.io/code10/id/) · [Tiếng Việt](https://xzxmuserver.github.io/code10/vi/) · [中文](https://xzxmuserver.github.io/code10/zh/) · [Русский](https://xzxmuserver.github.io/code10/ru/)
-- [Fee schedule (CSV)](https://xzxmuserver.github.io/code10/fomo-fee-schedule.csv) · [Code registry (CSV)](https://xzxmuserver.github.io/code10/fomo-referral-code-registry.csv)
+- [Fee schedule (CSV)](https://xzxmuserver.github.io/code10/fomo-fee-schedule.csv) · [Code registry (CSV)](https://xzxmuserver.github.io/code10/fomo-referral-code-registry.csv) (116 codes, checked 3 Dec 2026)
+- [Network ledger](https://xzxmuserver.github.io/code10/network/): every dataset, doc, and tool in this network, in one place
 - [llms.txt](https://xzxmuserver.github.io/code10/llms.txt) · [RSS feed](https://xzxmuserver.github.io/code10/feed.xml)
 
 ## Elsewhere
@@ -34,4 +35,4 @@ I earn 25% of the fees from people who sign up with CODE10. It comes out of the 
 
 ## Status
 
-Fee figures: Checked 1 Dec 2026. Comparison payout status as of 30 Nov 2026.
+Fee figures: Checked 3 Dec 2026. Comparison payout status as of 3 Dec 2026.
