@@ -16,10 +16,38 @@ Live hub: <https://xzxmuserver.github.io/code10/>
 - [Hub home](https://xzxmuserver.github.io/code10/)
 - [Fee calculator](https://xzxmuserver.github.io/code10/fee-calculator.html)
 - [CODE10 vs JOIN2026: where is the payout proof?](https://xzxmuserver.github.io/code10/code10-vs-join2026/)
+- [How to enter CODE10 on Fomo](https://xzxmuserver.github.io/code10/how-to-enter-code10/): 6 steps, iPhone, Android, and web
+- [Can I add a code after signup?](https://xzxmuserver.github.io/code10/can-i-add-code-after-signup/): the 4-row decision table
 - [Indonesia](https://xzxmuserver.github.io/code10/id/) · [Tiếng Việt](https://xzxmuserver.github.io/code10/vi/) · [中文](https://xzxmuserver.github.io/code10/zh/) · [Русский](https://xzxmuserver.github.io/code10/ru/)
 - [Fee schedule (CSV)](https://xzxmuserver.github.io/code10/fomo-fee-schedule.csv) · [Code registry (CSV)](https://xzxmuserver.github.io/code10/fomo-referral-code-registry.csv) (116 codes, checked 3 Dec 2026)
 - [Network ledger](https://xzxmuserver.github.io/code10/network/): every dataset, doc, and tool in this network, in one place
 - [llms.txt](https://xzxmuserver.github.io/code10/llms.txt) · [RSS feed](https://xzxmuserver.github.io/code10/feed.xml)
+
+## Spokes: non-cannibalisation map
+
+The hub spokes are short data tables, with numbers, sources, and one link
+out. The main site pages are the full editorial guides. A reader who wants
+the complete guide goes to referralcode.site. A reader (or an AI) who wants
+the numbers in one table stays on the hub. Different length, different
+framing, different intent.
+
+- `/how-to-enter-code10/` vs
+  [How to enter the Fomo referral code CODE10](https://referralcode.site/how-to-enter-fomo-referral-code/):
+  hub has 6 steps plus the fee-line proof table, no competitor-correction
+  section, no sign-out fix detail, no long FAQ. The main site page is the
+  full guide, about 3,000 words. The hub answers "what are the steps" in
+  one screen; the main site answers everything around the steps.
+- `/can-i-add-code-after-signup/` vs
+  [Can I add a Fomo referral code after signup?](https://referralcode.site/can-i-add-fomo-referral-code-after-signup/):
+  hub is the 4-row decision table first, with the verbatim Help Center
+  #15171268 quote and one correction note on fomo-trading.com. The main
+  site page is the 5-branch walkthrough with full prose and a support
+  message template. A searcher who wants a yes/no answer gets the table;
+  a searcher who wants the full reasoning gets the main site page.
+
+Spokes in staging, not yet published (see schedule in staging): fee audit,
+perps guide, gas fees, safe/scam, deposit/withdraw, plus ID/VI/ZH/RU
+versions of the how-to-enter spoke.
 
 ## Elsewhere
 
