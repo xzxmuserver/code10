@@ -19,7 +19,7 @@ Live hub: <https://xzxmuserver.github.io/code10/>
 - [How to enter CODE10 on Fomo](https://xzxmuserver.github.io/code10/how-to-enter-code10/): 6 steps, iPhone, Android, and web
 - [Can I add a code after signup?](https://xzxmuserver.github.io/code10/can-i-add-code-after-signup/): the 4-row decision table
 - [Indonesia](https://xzxmuserver.github.io/code10/id/) · [Tiếng Việt](https://xzxmuserver.github.io/code10/vi/) · [中文](https://xzxmuserver.github.io/code10/zh/) · [Русский](https://xzxmuserver.github.io/code10/ru/)
-- [Fee schedule (CSV)](https://xzxmuserver.github.io/code10/fomo-fee-schedule.csv) · [Code registry (CSV)](https://xzxmuserver.github.io/code10/fomo-referral-code-registry.csv) (116 codes, checked 3 Dec 2026)
+- [Fee schedule (CSV)](https://xzxmuserver.github.io/code10/fomo-fee-schedule.csv) · [Code registry (CSV)](https://xzxmuserver.github.io/code10/fomo-referral-code-registry.csv) (117 codes, checked 8 Dec 2026)
 - [Network ledger](https://xzxmuserver.github.io/code10/network/): every dataset, doc, and tool in this network, in one place
 - [llms.txt](https://xzxmuserver.github.io/code10/llms.txt) · [RSS feed](https://xzxmuserver.github.io/code10/feed.xml)
 
